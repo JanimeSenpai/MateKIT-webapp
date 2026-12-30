@@ -1,0 +1,4 @@
+Podstawa trójkąta równoramiennego ma $a cm, a wysokość opuszczona na podstawę ma $b cm. Ile cm ma ramię?
+Dany jest trójkąt równoramienny o podstawie $a cm i polu $a*$b/2 cm². Ile wynosi jego wysokość?
+Podstawa trójkąta równoramiennego ma $a*2 cm, a pole wynosi $a*$b/2 cm². Ile cm ma ramię?
+Trójkąt równoramienny ma podstawę długości $a cm i ramię długości $b cm. Ile cm wynosi obwód tego trójkąta?

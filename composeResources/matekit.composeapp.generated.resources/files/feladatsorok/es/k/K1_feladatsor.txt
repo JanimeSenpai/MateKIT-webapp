@@ -1,0 +1,6 @@
+¿De cuántas maneras se puede elegir a 1 niño de un grupo de 9?
+¿De cuántas maneras se puede poner en fila a 3 niños?
+¿De cuántas maneras se puede formar un número de tres cifras con los dígitos 1, 2, 3?
+¿De cuántas maneras se puede formar un número de tres cifras con los dígitos 1, 2, 2?
+¿De cuántas maneras se puede formar un número de tres cifras con los dígitos 1, 2, 0?
+¿De cuántas maneras se puede elegir a 2 niños de un grupo de 4?

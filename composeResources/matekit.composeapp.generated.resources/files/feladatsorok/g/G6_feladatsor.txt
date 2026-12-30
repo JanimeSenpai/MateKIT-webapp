@@ -1,0 +1,5 @@
+Mi az (5;2) ponttükörképe Y tengelyre?
+Mennyi az (1;1), (5;1) és az (5;5) koordinátákon csúccsal rendelkező háromszög területe egységben? (Egy számot adjon meg!)
+Mennyi az (1;1), (6;1), (2;4) és a (7;4) koordinátákon csúccsal rendelkező négyszög területe egységben? (Egy számot adjon meg!)
+Egy kocka térfogata 125 köbcentiméter. Hány cm egy éle?  (Egy számot adjon meg!)
+Egy kocka felszíne 54 négyzetcentiméter. Hány cm egy éle?

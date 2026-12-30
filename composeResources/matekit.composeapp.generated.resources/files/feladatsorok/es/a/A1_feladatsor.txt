@@ -1,0 +1,7 @@
+¿Qué fracción de las letras "AAABB" son "A"?
+¿Cuánto es 1/3+1/3? (¡Indica la fracción irreducible!)
+¿Cuánto es 5/5+7/5? (¡Indica la fracción irreducible!)
+¿Cuánto es 9/4-3/4? (¡Indica la fracción irreducible!)
+1/2=?/4 (Indica un número)
+1/2=?/100 (Indica un número)
+3/5=?/100 (Indica un número)

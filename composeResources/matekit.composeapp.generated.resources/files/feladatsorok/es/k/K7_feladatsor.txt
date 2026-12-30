@@ -1,0 +1,5 @@
+En un grupo de 10 personas, todos se dan la mano con todos. ¿Cuántos apretones de manos hay en total?
+¿De cuántas maneras pueden sentarse en fila 5 matrimonios si cada pareja debe sentarse junta?
+En un grupo de 11 personas, cada una da 2 besos a cada una de las demás. ¿Cuántos besos se dan en total?
+¿De cuántas maneras se pueden pagar 100 Ft con las monedas húngaras habituales?
+¿De cuántas maneras se puede descomponer el 11 como suma de 3 números enteros positivos? (Sin importar el orden.)

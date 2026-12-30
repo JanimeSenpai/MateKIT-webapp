@@ -1,0 +1,4 @@
+In how many ways can you arrange 4 children in a line?
+In how many ways can you arrange the letters AABB in a line?
+I want to buy 5 roses, and there are yellow and red ones available. In how many ways can I choose a bouquet?
+In how many ways can you choose 2 children out of 5?

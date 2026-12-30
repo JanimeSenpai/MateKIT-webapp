@@ -1,0 +1,5 @@
+How many 2-digit numbers are divisible by 3?
+How many 3-digit numbers are divisible by 3?
+How many 3-digit numbers do not contain the digit 9?
+How many four-digit even numbers are there?
+How many 3-digit numbers consist only of even digits?

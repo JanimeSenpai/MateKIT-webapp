@@ -1,0 +1,3 @@
+Il lato di un rombo misura $a cm, quanti cm misura il suo perimetro?
+Un rombo ha lato $a cm e altezza $b cm, quanti cm² misura la sua area?
+Una diagonale di un rombo misura $a cm e l'altra $b cm. Quanti cm² misura la sua area?

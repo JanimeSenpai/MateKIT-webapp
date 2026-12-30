@@ -1,0 +1,5 @@
+Come si chiama un quadrilatero che ha almeno una coppia di lati paralleli?
+Come si chiama il segmento che unisce il centro della circonferenza con un punto sulla circonferenza?
+Come si calcola l'area di un rettangolo di lati a e b? A: 2(a+b) B: a*b C:(a+b)*(a+b) D: 2ab/2 (Inserisci una lettera maiuscola!)
+Quanti centimetri cubi è il volume di un cubo di spigolo 8 cm? (Inserisci un numero!)
+Quanti centimetri quadrati è la superficie totale di un cubo di spigolo 8 cm? (Inserisci un numero!)

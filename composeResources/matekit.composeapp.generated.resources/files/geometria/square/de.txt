@@ -1,0 +1,6 @@
+Eine Seite eines Quadrats ist $a cm lang. Wie viel cm beträgt sein Umfang?
+Eine Seite eines Quadrats ist $a cm lang. Wie viel cm² beträgt sein Flächeninhalt?
+Ein Quadrat hat den Flächeninhalt $a*$a cm², wie viel cm ist seine Seite?
+Ein Quadrat hat einen Umfang von $4*$a cm, wie viel cm sind seine Seiten?
+Der Umfang eines Quadrats ist $4*$a cm, wie viel cm² ist sein Flächeninhalt?
+Der Flächeninhalt eines Quadrats ist $a*$a cm², wie viel cm ist sein Umfang?

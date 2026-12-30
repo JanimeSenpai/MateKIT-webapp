@@ -1,0 +1,8 @@
+The sides of a rectangular cuboid are $a, $b, and $c cm long, how many cm² is its surface area?
+The sides of a rectangular cuboid are $a, $b, and $c cm long, how many cm³ is its volume?
+Two sides of a cuboid are $a and $b cm long, its surface area is 2*($a*$b+$b*$c+$c*$a) cm², how many cm is the third side?
+The two sides of a cuboid are $a and $b cm long, its volume is $a*$b*$c cm³, how many cm is the third side?
+The two sides of a cuboid are $a and $b cm long, its surface area is 2*($a*$b+$b*$c+$c*$a) cm², how many cm³ is its volume?
+The two sides of a cuboid are $a and $b cm long, its volume is $a*$b*$c cm³, how many cm² is its surface area?
+Two sides of a cuboid are $a and $b cm long, its surface area is 2*($a*$b+$b*$c+$c*$a) cm², how many cm is the third side?
+The two sides of a cuboid are $a and $b cm long, its volume is $a*$b*$c cm³, how many cm is the third side?

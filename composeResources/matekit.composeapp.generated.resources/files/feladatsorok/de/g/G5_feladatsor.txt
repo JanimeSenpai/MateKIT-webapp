@@ -1,0 +1,5 @@
+Wie heißt ein Viereck, das mindestens ein Paar paralleler Seiten hat?
+Wie heißt die Strecke, die den Mittelpunkt eines Kreises mit einem Punkt auf der Kreislinie verbindet?
+Wie berechnet man den Flächeninhalt eines Rechtecks mit den Seiten a und b? A: 2(a+b) B: a*b C:(a+b)*(a+b) D: 2ab/2 (Geben Sie einen Großbuchstaben an!)
+Wie viele Kubikzentimeter beträgt das Volumen eines Würfels mit einer Kantenlänge von 8 cm? (Geben Sie eine Zahl an!)
+Wie viele Quadratzentimeter beträgt der Oberflächeninhalt eines Würfels mit einer Kantenlänge von 8 cm? (Geben Sie eine Zahl an!)

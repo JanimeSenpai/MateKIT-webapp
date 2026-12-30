@@ -1,0 +1,10 @@
+Ile stopni ma jeden kąt wewnętrzny trójkąta równobocznego?
+Ile stopni ma jeden kąt wewnętrzny prostokąta?
+Ile stopni ma najmniejszy kąt trójkąta prostokątnego równoramiennego?
+Ile przekątnych ma trójkąt?
+Ile przekątnych ma czworokąt?
+Ile przekątnych ma pięciokąt?
+Ile osi symetrii ma litera "A"?
+Ile osi symetrii ma litera "H"?
+Ile osi symetrii ma kwadrat?
+Ile osi symetrii ma prostokąt?

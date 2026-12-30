@@ -1,0 +1,3 @@
+The side of a rhombus is $a cm, how many cm is its perimeter?
+A rhombus has side $a cm, height $b cm, how many cm² is its area?
+One diagonal of a rhombus is $a and the other is $b cm long. How many cm² is its area?

@@ -1,0 +1,8 @@
+Egy téglatest oldalai $a, $b, és $c cm hosszúak, hány cm² a felülete?
+Egy téglatest oldalai $a, $b, és $c cm hosszúak, hány cm³ a térfogata?
+Egy téglatest két oldala $a és $b cm hosszú, felülete 2*($a*$b+$b*$c+$c*$a) cm², hány cm a harmadik oldala?
+Egy téglatest két oldala $a és $b cm hosszú, térfogata $a*$b*$c cm³, hány cm a harmadik oldala?
+Egy téglatest két oldala $a és $b cm hosszú, felülete 2*($a*$b+$b*$c+$c*$a) cm², hány cm³ a térfogata?
+Egy téglatest két oldala $a és $b cm hosszú, térfogata $a*$b*$c cm³, hány cm² a felülete?
+Egy téglatest két oldala $a és $b cm hosszú, felülete 2*($a*$b+$b*$c+$c*$a) cm², hány cm a harmadik oldala?
+Egy téglatest két oldala $a és $b cm hosszú, térfogata $a*$b*$c cm³, hány cm a harmadik oldala?

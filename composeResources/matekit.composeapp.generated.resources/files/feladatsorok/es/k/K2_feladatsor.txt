@@ -1,0 +1,4 @@
+¿De cuántas maneras se puede poner en fila a 4 niños?
+¿De cuántas maneras se pueden ordenar en fila las letras AABB?
+Quiero comprar 5 rosas; hay amarillas y rojas. ¿De cuántas maneras puedo elegir el ramo?
+¿De cuántas maneras se puede elegir a 2 niños de un grupo de 5?

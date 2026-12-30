@@ -1,0 +1,5 @@
+Jak nazywa się czworokąt, który ma parę boków równoległych?
+Jak nazywa się odcinek łączący środek okręgu z punktem na okręgu?
+Jak obliczamy pole prostokąta o bokach a i b? A: 2(a+b) B: a*b C:(a+b)*(a+b) D: 2ab/2 (Podaj jedną wielką literę!)
+Ile centymetrów sześciennych wynosi objętość sześcianu o krawędzi 8 cm? (Podaj jedną liczbę!)
+Ile centymetrów kwadratowych wynosi pole powierzchni sześcianu o krawędzi 8 cm? (Podaj jedną liczbę!)

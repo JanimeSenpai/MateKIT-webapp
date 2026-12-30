@@ -1,0 +1,6 @@
+Egy téglalap egyik oldala $a cm hosszú, a másik $b cm hosszú, hány cm a téglalap kerülete?
+Egy téglalap egyik oldala $a cm hosszú, a másik $b cm hosszú, hány cm² a téglalap területe?
+Egy téglalap egyik oldala $a cm hosszú, a területe $a*$b cm², hány cm a téglalap másik oldalala?
+Egy téglalap egyik oldala $a cm hosszú, a területe $a*$b cm², hány cm a téglalap kerülete?
+Egy téglalap egyik oldala $a cm hosszú, a kerülete 2*($a+$b) cm, hány cm a téglalap másik oldalala?
+Egy téglalap egyik oldala $a cm hosszú, a kerülete 2*($a+$b) cm, hány cm² a téglalap területe?

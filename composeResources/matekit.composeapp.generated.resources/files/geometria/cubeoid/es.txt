@@ -1,0 +1,8 @@
+Los lados de un ortoedro miden $a, $b, y $c cm. ¿De cuántos cm² es el ára de su superficie?
+Los lados de un ortoedro miden $a, $b, y $c cm. ¿De cuántos cm³ es su volumen?
+Dos lados de un ortoedro miden $a y $b cm, el área de su superficie es 2*($a*$b+$b*$c+$c*$a) cm². ¿Cuántos cm mide el tercer lado?
+Dos lados de un ortoedro miden $a y $b cm, su volumen es $a*$b*$c cm³. ¿Cuántos cm mide el tercer lado?
+Dos lados de un ortoedro miden $a y $b cm, el área de su superficie es 2*($a*$b+$b*$c+$c*$a) cm². ¿De cuántos cm³ es su volumen?
+Dos lados de un ortoedro miden $a y $b cm, su volumen es $a*$b*$c cm³. ¿De cuántos cm² es el área de su superficie?
+Dos lados de un ortoedro miden $a y $b cm, el área de su superficie es 2*($a*$b+$b*$c+$c*$a) cm². ¿Cuántos cm mide el tercer lado?
+Dos lados de un ortoedro miden $a y $b cm, su volumen es $a*$b*$c cm³. ¿Cuántos cm mide el tercer lado?

@@ -1,0 +1,5 @@
+Ile jest liczb 2-cyfrowych podzielnych przez 3?
+Ile jest liczb 3-cyfrowych podzielnych przez 3?
+Ile jest liczb 3-cyfrowych, w których nie występuje cyfra 9?
+Ile jest parzystych liczb czterocyfrowych?
+Ile jest liczb 3-cyfrowych składających się wyłącznie z cyfr parzystych?

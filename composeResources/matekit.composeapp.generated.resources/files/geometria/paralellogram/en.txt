@@ -1,0 +1,3 @@
+One side of a parallelogram is $a cm long, and the height of the side is $b cm. What is the area of the parallelogram in square centimeters?"
+One side of a parallelogram is $a and the other side is $b cm long, how many cm is its perimeter?
+Given a parallelogram with side A of length $a cm and an area of $a*$b cm², what is the height measured from side A?

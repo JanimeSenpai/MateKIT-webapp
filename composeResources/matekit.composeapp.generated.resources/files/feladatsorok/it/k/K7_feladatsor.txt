@@ -1,0 +1,5 @@
+In un gruppo di 10 persone tutti stringono la mano a tutti. Quante strette di mano avvengono in totale?
+In quanti modi 5 coppie sposate possono sedersi in fila se i coniugi devono sedere uno accanto all'altro?
+In un gruppo ci sono 11 persone e ciascuno dà 2 baci sulla guancia a tutti gli altri. Quanti baci vengono dati in totale?
+In quanti modi si possono pagare 100 Ft con le normali monete ungheresi?
+In quanti modi si può scrivere 11 come somma di 3 numeri interi positivi? (Indipendentemente dall'ordine.)

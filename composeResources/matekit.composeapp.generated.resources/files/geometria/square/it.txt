@@ -1,0 +1,6 @@
+Il lato di un quadrato è lungo $a cm, quanti cm misura il suo perimetro?
+Il lato di un quadrato è lungo $a cm, quanti cm² misura la sua area?
+Un quadrato ha un'area di $a*$a cm², quanti cm misura il suo lato?
+Il perimetro di un quadrato è 4*$a cm, quanti cm misura un suo lato?
+Il perimetro di un quadrato è 4*$a cm, quanti cm² misura la sua area?
+L'area di un quadrato è $a*$a cm², quanti cm misura il suo perimetro?

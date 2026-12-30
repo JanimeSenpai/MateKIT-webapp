@@ -1,0 +1,3 @@
+¿De cuántas maneras se pueden elegir 2 de 6 sabores de helado?
+¿De cuántas maneras se pueden sacrificar 3 de 7 cerdos?
+¿De cuántas maneras se pueden elegir un secretario y un presidente entre 10 personas? (no puede ser la misma persona)

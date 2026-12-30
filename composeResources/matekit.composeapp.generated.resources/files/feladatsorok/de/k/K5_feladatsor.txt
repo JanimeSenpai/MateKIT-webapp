@@ -1,0 +1,5 @@
+Wie viele 2-stellige Zahlen gibt es, die durch 3 teilbar sind?
+Wie viele 3-stellige Zahlen gibt es, die durch 3 teilbar sind?
+Wie viele 3-stellige Zahlen gibt es, in denen die Ziffer 9 nicht vorkommt?
+Wie viele vierstellige gerade Zahlen gibt es?
+Wie viele 3-stellige Zahlen gibt es, die nur aus geraden Ziffern bestehen?

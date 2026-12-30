@@ -1,0 +1,6 @@
+Ile stopni ma kąt prosty?
+Ile stopni ma kąt półpełny?
+Ile wynosi suma miar kątów wewnętrznych trójkąta? (Podaj jedną liczbę!)
+Ile cm ma średnica okręgu o promieniu 3 cm?
+Ile cm wynosi obwód kwadratu o boku 10 cm?
+Ile cm² wynosi pole kwadratu o boku 10 cm?

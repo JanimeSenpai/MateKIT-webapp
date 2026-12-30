@@ -1,0 +1,7 @@
+Quale frazione delle lettere "AAABB" è "A"?
+Quanto fa 1/3+1/3? (Inserisci la frazione ridotta ai minimi termini!)
+Quanto fa 5/5+7/5? (Inserisci la frazione ridotta ai minimi termini!)
+Quanto fa 9/4-3/4? (Inserisci la frazione ridotta ai minimi termini!)
+1/2=?/4 (Inserisci un numero)
+1/2=?/100 (Inserisci un numero)
+3/5=?/100 (Inserisci un numero)

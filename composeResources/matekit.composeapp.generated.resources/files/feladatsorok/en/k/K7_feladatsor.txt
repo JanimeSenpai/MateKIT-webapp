@@ -1,0 +1,5 @@
+In a group of 10 people, everyone shakes hands with everyone else. How many handshakes happen in total?
+In how many ways can 5 married couples sit in a row next to each other if each couple sits together?
+There are 11 people in a group, and everyone gives everyone else 2 cheek kisses. How many kisses are given in total?
+In how many ways can we pay 100 Ft using standard Hungarian coins?
+In how many ways can 11 be written as the sum of 3 positive integers? (Regardless of order.)

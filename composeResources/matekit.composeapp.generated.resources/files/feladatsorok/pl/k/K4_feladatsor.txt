@@ -1,0 +1,3 @@
+Na ile sposobów można wybrać 2 rodzaje lodów spośród 6?
+Na ile sposobów można ubić 3 świnki spośród 7?
+Na ile sposobów można wybrać sekretarza i przewodniczącego spośród 10 osób? (nie może to być ta sama osoba)

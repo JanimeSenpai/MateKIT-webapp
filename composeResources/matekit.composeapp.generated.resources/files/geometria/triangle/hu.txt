@@ -1,0 +1,4 @@
+Egy háromszög oldalai $a, $b, és $c cm hosszúak, hány cm a kerülete?
+Egy háromszög egyik oldala $a cm hosszú, az oldalhoz tartozó magassága $b cm. Hány cm² a területe?
+Egy háromszög egyik oldala $a cm hosszú, területe $a*$b/2 cm². Hány cm a megadott oldalhoz tartozó magassága?
+Egy háromszög két oldala $a és $b cm hosszúak, kerülete $a+$b+$c cm. Hány cm a harmadik oldala?

@@ -1,0 +1,4 @@
+I lati di un triangolo sono lunghi $a, $b e $c cm, quanti cm misura il suo perimetro?
+Un lato di un triangolo è lungo $a cm e l'altezza relativa a quel lato misura $b cm. Quanti cm² misura la sua area?
+Un lato di un triangolo è lungo $a cm e la sua area è $a*$b/2 cm². Quanti cm misura l'altezza relativa a quel lato?
+Due lati di un triangolo sono lunghi $a e $b cm, il suo perimetro è $a+$b+$c cm. Quanti cm misura il terzo lato?

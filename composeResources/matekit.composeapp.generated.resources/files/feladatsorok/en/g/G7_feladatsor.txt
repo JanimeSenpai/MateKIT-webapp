@@ -1,0 +1,6 @@
+You want to frame a 10*15 picture with a 2 cm wide wooden strip so that the entire picture is visible. How many cm of strip do you need to make the frame? (Simple rectangular cross-section strip) (Enter a single number!)
+We build a tower out of 3 cubes, each with an edge length of 4 cm. What is the surface area of this solid in cm²? (Enter a single number!)
+An open-top box has walls that are 1 cm thick. Its outer dimensions are: width: 20 cm, length: 10 cm, height: 8 cm. What is its inner volume in cm³?
+0.2 cubic decimeters + 2 cubic meters = ? cubic centimeters
+0.4 square decimeters + 1 square meter = ? square centimeters
+The volume of a cube is 1 liter. What is the length of its edge in cm? (wall thickness=0) (Enter a single number!)

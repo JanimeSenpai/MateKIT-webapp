@@ -1,0 +1,5 @@
+What is the name of a quadrilateral that has a pair of parallel sides?
+What is the name of the line segment connecting the center of a circle to a point on its circumference?
+How do we calculate the area of a rectangle with sides a and b? A: 2(a+b) B: a*b C:(a+b)*(a+b) D: 2ab/2 (Enter a single capital letter!)
+What is the volume in cm³ of a cube with an edge length of 8 cm? (Enter a single number!)
+What is the surface area in cm² of a cube with an edge length of 8 cm? (Enter a single number!)

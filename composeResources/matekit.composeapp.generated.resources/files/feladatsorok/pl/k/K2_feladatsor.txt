@@ -1,0 +1,4 @@
+Na ile sposobów można ustawić w kolejce 4 dzieci?
+Na ile sposobów można ustawić w kolejności litery AABB?
+Chcę kupić 5 róż, dostępne są żółte i czerwone. Na ile sposobów mogę wybrać bukiet?
+Na ile sposobów można wybrać 2 dzieci spośród 5?

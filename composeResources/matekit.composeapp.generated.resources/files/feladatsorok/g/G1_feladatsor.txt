@@ -1,0 +1,6 @@
+Hány fokos a derékszög?
+Hány fokos az egyenesszög?
+Mennyi a háromszög belső szögeinek összege? (Egy számot adjon meg!)
+Hány cm egy 3 cm sugarú kör átmérője?
+Hány cm a 10 cm oldalú négyzet kerülete?
+Hány cm a 10 cm oldalú négyzet területe?

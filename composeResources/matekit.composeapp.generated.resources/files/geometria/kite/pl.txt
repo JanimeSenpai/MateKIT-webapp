@@ -1,0 +1,2 @@
+Przekątne deltoidu mają długości $a i $b cm. Ile cm² wynosi jego pole?
+Boki deltoidu mają długości $a i $b cm. Ile cm wynosi jego obwód?

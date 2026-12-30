@@ -1,0 +1,5 @@
+Wie lautet der Spiegelpunkt von (5;2) an der Y-Achse?
+Wie groß ist der Flächeninhalt des Dreiecks mit den Eckpunkten (1;1), (5;1) und (5;5) in Flächeneinheiten? (Geben Sie eine Zahl an!)
+Wie groß ist der Flächeninhalt des Vierecks mit den Eckpunkten (1;1), (6;1), (2;4) und (7;4) in Flächeneinheiten? (Geben Sie eine Zahl an!)
+Das Volumen eines Würfels beträgt 125 Kubikzentimeter. Wie viele cm beträgt eine Kante? (Geben Sie eine Zahl an!)
+Der Oberflächeninhalt eines Würfels beträgt 54 Quadratzentimeter. Wie viele cm beträgt eine Kante?

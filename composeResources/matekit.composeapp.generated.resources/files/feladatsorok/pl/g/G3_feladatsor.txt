@@ -1,0 +1,8 @@
+Ile wynosi suma miar kątów wewnętrznych czworokąta? (Podaj jedną liczbę!)
+Ile wynosi suma miar kątów wewnętrznych pięciokąta? (Podaj jedną liczbę!)
+Ile wynosi suma miar kątów zewnętrznych czworokąta? (Podaj jedną liczbę!)
+Ile wynosi suma miar kątów zewnętrznych pięciokąta? (Podaj jedną liczbę!)
+Ile cm ma najdłuższa cięciwa okręgu o promieniu 4 cm? (Podaj jedną liczbę!)
+Czy trójkąt może mieć dwa kąty proste? (T: tak, N: nie)
+Czy boki trójkąta mogą mieć długości 3 cm, 2 cm i 5 cm? (T: tak, N: nie)
+Ile cm wynosi obwód trójkąta równobocznego o boku 8 cm? (Podaj jedną liczbę!)

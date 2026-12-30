@@ -1,0 +1,3 @@
+Bok rombu ma długość $a cm. Ile cm wynosi jego obwód?
+Romb ma bok długości $a cm i wysokość $b cm. Ile cm² wynosi jego pole?
+Jedna przekątna rombu ma długość $a cm, a druga $b cm. Ile cm² wynosi jego pole?

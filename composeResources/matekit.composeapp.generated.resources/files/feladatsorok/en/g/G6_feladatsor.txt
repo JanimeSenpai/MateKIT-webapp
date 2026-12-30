@@ -1,0 +1,5 @@
+What is the reflection of the point (5;2) across the Y-axis?
+What is the area in square units of the triangle with vertices at (1;1), (5;1), and (5;5)? (Enter a single number!)
+What is the area in square units of the quadrilateral with vertices at (1;1), (6;1), (2;4), and (7;4)? (Enter a single number!)
+The volume of a cube is 125 cm³. What is the length of one edge in cm? (Enter a single number!)
+The surface area of a cube is 54 cm². What is the length of one edge in cm?

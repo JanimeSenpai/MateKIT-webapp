@@ -1,0 +1,4 @@
+La base di un triangolo isoscele misura $a cm, l'altezza relativa alla base misura $b centimetri, quanti cm misura il lato obliquo?
+Dato un triangolo isoscele con base $a cm e area $a*$b/2 cm², quanto misura l'altezza?
+La base di un triangolo isoscele misura $a*2 cm e l'area è $a*$b/2 cm², quanti cm misura il lato obliquo?
+Un triangolo isoscele ha una base di $a cm e il lato obliquo misura $b cm. Quanti cm misura il perimetro del triangolo?

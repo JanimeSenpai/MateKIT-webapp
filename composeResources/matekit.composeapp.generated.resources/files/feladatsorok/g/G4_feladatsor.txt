@@ -1,0 +1,8 @@
+Hány cm a 81 négyzetcentiméter területű négyzet oldala? (Egy számot adjon meg!)
+Hány cm a 72 cm kerületű szabályos hatszög egy oldala? (Egy számot adjon meg!)
+Hány fok a szabályos hatszög egy szöge?  (Egy számot adjon meg!)
+Hány átlója van egy szabályos hatszögnek?
+Hány átlója van egy szabályos hétszögnek?
+Hány cm egy 7 cm és 9 cm oldalú téglalap kerülete? (Egy számot adjon meg!)
+Hány cm egy 7 cm és 9 cm oldalú téglalap területe? (Egy számot adjon meg!)
+Hány négyzetcentiméter a 8 cm és 10 cm befogójú derékszögű háromszög területe? (Egy számot adjon meg!)

@@ -1,0 +1,3 @@
+Las bases de un trapecio miden $a cm y $c cm, su altura es de $b cm. De cuántos cm2 es su área?
+Las bases de un trapecio miden $a cm y $c cm, su área es de ($a+$c)/2*$b cm². ¿Cuántos cm mide su altura?
+Una de las bases de un trapecio mide $a cm, su altura mide $b cm z el área es de ($a+$c)/2*$b cm². ¿Cuántos cm mide la otra base?

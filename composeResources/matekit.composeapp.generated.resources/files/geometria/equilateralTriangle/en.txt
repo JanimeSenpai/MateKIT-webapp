@@ -1,0 +1,2 @@
+One side of an equilateral triangle is $a cm, how many cm is its perimeter?
+An equilateral triangle has a perimeter of 3*$a cm, how many cm is one of its sides?

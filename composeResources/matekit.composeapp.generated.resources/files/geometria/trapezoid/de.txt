@@ -1,0 +1,3 @@
+Eine Basis eines Trapezes ist $a cm lang, die andere Basis ist $c cm lang und seine Höhe ist $b cm. Wie viel cm² beträgt seine Flächeninhalt?
+Eine Basis eines Trapezes ist $a cm lang, die andere Basis ist $c cm lang, die Flächeninhalt ist ($a+$c)/2*$b cm², wie viel cm ist seine Höhe?
+Eine Basis eines Trapezes ist $a cm lang, seine Höhe beträgt $b cm, seine Flächeninhalt ist ($a+$c)/2*$b cm², wie viel cm ist die andere Basis?

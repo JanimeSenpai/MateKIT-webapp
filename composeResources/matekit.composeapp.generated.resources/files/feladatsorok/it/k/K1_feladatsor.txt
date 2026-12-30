@@ -1,0 +1,6 @@
+In quanti modi si può scegliere un bambino tra 9?
+In quanti modi si possono mettere in fila 3 bambini?
+In quanti modi si può formare un numero di tre cifre con le cifre 1, 2, 3?
+In quanti modi si può formare un numero di tre cifre con le cifre 1, 2, 2?
+In quanti modi si può formare un numero di tre cifre con le cifre 1, 2, 0?
+In quanti modi si possono scegliere 2 bambini tra 4?

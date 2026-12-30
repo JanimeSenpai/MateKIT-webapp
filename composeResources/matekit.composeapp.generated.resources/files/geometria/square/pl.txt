@@ -1,0 +1,6 @@
+Bok kwadratu ma długość $a cm. Ile cm wynosi jego obwód?
+Bok kwadratu ma długość $a cm. Ile cm² wynosi jego pole?
+Pole kwadratu wynosi $a*$a cm². Ile cm ma długość jego boku?
+Obwód kwadratu wynosi 4*$a cm. Ile cm ma długość jego boku?
+Obwód kwadratu wynosi 4*$a cm. Ile cm² wynosi jego pole?
+Pole kwadratu wynosi $a*$a cm². Ile cm wynosi jego obwód?

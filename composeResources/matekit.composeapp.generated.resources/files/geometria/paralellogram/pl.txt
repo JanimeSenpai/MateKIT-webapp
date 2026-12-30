@@ -1,0 +1,3 @@
+Bok równoległoboku ma długość $a cm, a wysokość opuszczona na ten bok ma $b cm. Ile cm² wynosi pole tego równoległoboku?
+Jeden bok równoległoboku ma długość $a cm, a drugi $b cm. Ile cm wynosi jego obwód?
+Dany jest równoległobok o boku A długości $a cm i polu $a*$b cm². Ile wynosi wysokość opuszczona na bok A?

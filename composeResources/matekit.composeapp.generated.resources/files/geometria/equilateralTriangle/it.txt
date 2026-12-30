@@ -1,0 +1,2 @@
+Il lato di un triangolo equilatero misura $a cm, quanti cm misura il suo perimetro?
+Un triangolo equilatero ha un perimetro di 3*$a cm, quanti cm misura un suo lato?

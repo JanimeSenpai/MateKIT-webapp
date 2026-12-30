@@ -1,0 +1,10 @@
+Hány fok a szabályos háromszög egy belső szöge?
+Hány fok a téglalap egy belső szöge?
+Hány fok az egyenlő szárú derékszögű háromszög legkisebb szöge?
+Hány átlója van egy háromszögnek?
+Hány átlója van egy négyszögnek?
+Hány átlója van egy ötszögnek?
+Hány szimmetriatengelye van az "A" betűnek?
+Hány szimmetriatengelye van a "H" betűnek?
+Hány szimmetriatengelye van egy négyzetnek?
+Hány szimmetriatengelye van egy téglalapnak?

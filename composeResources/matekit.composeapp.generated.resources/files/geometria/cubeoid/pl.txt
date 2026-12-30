@@ -1,0 +1,8 @@
+Krawędzie prostopadłościanu mają długości $a, $b i $c cm. Ile cm² wynosi jego pole powierzchni?
+Krawędzie prostopadłościanu mają długości $a, $b i $c cm. Ile cm³ wynosi jego objętość?
+Dwie krawędzie prostopadłościanu mają długości $a i $b cm, a jego pole powierzchni wynosi 2*($a*$b+$b*$c+$c*$a) cm². Ile cm ma trzecia krawędź?
+Dwie krawędzie prostopadłościanu mają długości $a i $b cm, a jego objętość wynosi $a*$b*$c cm³. Ile cm ma trzecia krawędź?
+Dwie krawędzie prostopadłościanu mają długości $a i $b cm, a jego pole powierzchni wynosi 2*($a*$b+$b*$c+$c*$a) cm². Ile cm³ wynosi jego objętość?
+Dwie krawędzie prostopadłościanu mają długości $a i $b cm, a jego objętość wynosi $a*$b*$c cm³. Ile cm² wynosi jego pole powierzchni?
+Dwie krawędzie prostopadłościanu mają długości $a i $b cm, a jego pole powierzchni wynosi 2*($a*$b+$b*$c+$c*$a) cm². Ile cm ma trzecia krawędź?
+Dwie krawędzie prostopadłościanu mają długości $a i $b cm, a jego objętość wynosi $a*$b*$c cm³. Ile cm ma trzecia krawędź?

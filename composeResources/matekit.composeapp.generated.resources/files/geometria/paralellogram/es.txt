@@ -1,0 +1,3 @@
+Uno de los lados de un paralelogramo mide $a cm, la altura perteneciente al mismo lado es de $b cm. ¿De cuántos cm² es su área?
+Uno de los lados de un paralelogramo mide $a cm, el otro $b cm. ¿De cuántos cm es su perímetro?
+Uno de los lados de un paralelogramo mide $a cm, su área es de $a*$b cm². ¿Cuántos cm mide la altura perteneciente al mismo lado?

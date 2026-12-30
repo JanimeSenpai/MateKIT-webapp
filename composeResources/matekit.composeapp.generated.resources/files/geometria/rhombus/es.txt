@@ -1,0 +1,3 @@
+¿De cuántos cm es el perímetro de un rombo de $a cm de lado?
+La altura de un rombo de $a cm de lado mide $b cm. ¿De cuántos cm² es el área del rombo?
+Las diagonales de un rombo miden $a cm y $b cm. ¿De cuántos cm² es el área del rombo?

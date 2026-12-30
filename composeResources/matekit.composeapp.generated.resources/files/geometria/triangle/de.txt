@@ -1,0 +1,4 @@
+Die Seiten eines Dreiecks $a, $b und $c sind cm lang. Wie viel cm ist sein Umfang?
+Eine Seite eines Dreiecks ist $a cm lang und die Höhe zu dieser Seite ist $b cm. Wie viel cm² beträgt der Flächeninhalt?
+Eine Seite eines Dreiecks ist $a cm lang und sein Flächeninhalt ist $a*$b/2 cm². Wie viel cm ist die Höhe zur gegebenen Seite?
+Die beiden Seiten eines Dreiecks sind $a und $b cm lang, der Umfang $a+$b+$c cm. Wie viel cm ist die dritte Seite?

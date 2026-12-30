@@ -1,0 +1,8 @@
+¿Cuántos cm mide el lado de un cuadrado de 81 centímetros cuadrados de área? (¡Indica un número!)
+¿Cuántos cm mide un lado de un hexágono regular de 72 cm de perímetro? (¡Indica un número!)
+¿Cuántos grados mide un ángulo interior de un hexágono regular? (¡Indica un número!)
+¿Cuántas diagonales tiene un hexágono regular?
+¿Cuántas diagonales tiene un heptágono regular?
+¿Cuántos cm mide el perímetro de un rectángulo de 7 cm y 9 cm de lado? (¡Indica un número!)
+¿Cuántos cm² mide el área de un rectángulo de 7 cm y 9 cm de lado? (¡Indica un número!)
+¿Cuántos centímetros cuadrados mide el área de un triángulo rectángulo con catetos de 8 cm y 10 cm? (¡Indica un número!)

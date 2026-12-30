@@ -1,0 +1,2 @@
+Die Seite eines Würfels ist $a cm lang. Wie viel cm² beträgt seine Oberfläche?
+Die Seite eines Würfels ist $a cm lang. Wie viel cm³ beträgt sein Volumen?

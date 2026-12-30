@@ -1,0 +1,5 @@
+¿Cuál es la imagen simétrica del punto (5;2) respecto al eje Y?
+¿Cuál es el área en unidades cuadradas del triángulo con vértices en las coordenadas (1;1), (5;1) y (5;5)? (¡Indica un número!)
+¿Cuál es el área en unidades cuadradas del cuadrilátero con vértices en las coordenadas (1;1), (6;1), (2;4) y (7;4)? (¡Indica un número!)
+El volumen de un cubo es de 125 centímetros cúbicos. ¿Cuántos cm mide una arista? (¡Indica un número!)
+El área de la superficie de un cubo es de 54 centímetros cuadrados. ¿Cuántos cm mide una arista?

@@ -1,0 +1,5 @@
+Hány 2 jegyű 3-mal osztható szám van?
+Hány 3 jegyű 3-mal osztható szám van?
+Hány olyan 3 jegyű szám van, amiben nincs 9-es számjegy?
+Hány négyjegyű páros szám van?
+Hány csak páros számjegyekből álló 3 jegyű szám van?

@@ -1,0 +1,8 @@
+What is the side length in cm of a square with an area of 81 cm²? (Enter a single number!)
+What is the side length in cm of a regular hexagon with a perimeter of 72 cm? (Enter a single number!)
+How many degrees is one interior angle of a regular hexagon? (Enter a single number!)
+How many diagonals does a regular hexagon have?
+How many diagonals does a regular heptagon have?
+What is the perimeter in cm of a rectangle with side lengths 7 cm and 9 cm? (Enter a single number!)
+What is the area in cm² of a rectangle with side lengths 7 cm and 9 cm? (Enter a single number!)
+What is the area in cm² of a right-angled triangle with legs of 8 cm and 10 cm? (Enter a single number!)

@@ -1,0 +1,5 @@
+Qual è il simmetrico del punto (5;2) rispetto all'asse Y?
+Qual è l'area, in unità quadrate, del triangolo con vertici di coordinate (1;1), (5;1) e (5;5)? (Inserisci un numero!)
+Qual è l'area, in unità quadrate, del quadrilatero con vertici di coordinate (1;1), (6;1), (2;4) e (7;4)? (Inserisci un numero!)
+Il volume di un cubo è 125 centimetri cubi. Quanti cm misura uno spigolo? (Inserisci un numero!)
+La superficie totale di un cubo è 54 centimetri quadrati. Quanti cm misura uno spigolo?

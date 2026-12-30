@@ -1,0 +1,4 @@
+The sides of a triangle are $a, $b, and $c cm long, how many cm is its perimeter?
+One side of a triangle is $a cm long and the height measured from that side is $b cm. How many cm² is its area?
+One side of a triangle is $a cm long and its area is $a*$b/2 cm². How many cm is the height measured from the given side?
+Two sides of a triangle are $a and $b cm long, its perimeter is $a+$b+$c cm. How many cm is the length of the third side?

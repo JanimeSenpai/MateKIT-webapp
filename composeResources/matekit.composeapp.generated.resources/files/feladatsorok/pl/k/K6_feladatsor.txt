@@ -1,0 +1,3 @@
+Ile jest liczb 3-cyfrowych o różnych cyfrach?
+Ile liczb 3-cyfrowych zawiera cyfrę 8?
+Na ile sposobów można podzielić 6 osób na 2 grupy?

@@ -1,0 +1,6 @@
+Quieres enmarcar una foto de 10*15 con un listón de 2 cm de ancho para que se vea toda la imagen. ¿Cuántos cm de listón necesitas para hacer el marco? (Listón liso de sección rectangular) (¡Indica un número!)
+Construimos una torre con 3 cubos de 4 cm de arista. ¿Cuántos centímetros cuadrados mide el área de la superficie de este cuerpo? (¡Indica un número!)
+Una caja abierta por arriba tiene paredes de 1 cm de grosor. Sus dimensiones exteriores son: ancho: 20 cm, largo: 10 cm, altura: 8 cm. ¿Cuántos centímetros cúbicos mide su volumen interior?
+0,2 decímetros cúbicos + 2 metros cúbicos = ? centímetros cúbicos
+0,4 decímetros cuadrados + 1 metro cuadrado = ? centímetros cuadrados
+El volumen de un cubo es de 1 litro, ¿cuántos cm mide su arista? (grosor de pared=0) (¡Indica un número!)

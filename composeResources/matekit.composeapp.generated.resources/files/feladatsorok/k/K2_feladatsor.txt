@@ -1,0 +1,4 @@
+Hányféleképpen lehet 4 gyereket sorbaállítani?
+Hányféleképpen lehet az AABB betűket sorbaállítani?
+5 rózsát akarok venni, sárgák és pirosak vannak. Hányféleképpen választhatok csokrot?
+Hányféleképpen lehet 5 gyerekből 2-t választani?

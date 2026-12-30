@@ -1,0 +1,3 @@
+In quanti modi si possono scegliere 2 gusti di gelato tra 6?
+In quanti modi si possono scegliere 3 maialini da macellare tra 7?
+In quanti modi si possono scegliere un segretario e un presidente tra 10 persone? (non può essere la stessa persona)

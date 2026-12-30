@@ -1,0 +1,6 @@
+Un lato di un rettangolo è lungo $a cm e l'altro $b cm, quanti cm misura il perimetro del rettangolo?
+Un lato di un rettangolo è lungo $a cm e l'altro $b cm, quanti cm² misura l'area del rettangolo?
+Un lato di un rettangolo è lungo $a cm e la sua area è $a*$b cm², quanti cm misura l'altro lato del rettangolo?
+Un lato di un rettangolo è lungo $a cm e la sua area è $a*$b cm², quanti cm misura il perimetro del rettangolo?
+Un lato di un rettangolo è lungo $a cm e il suo perimetro è 2*($a+$b) cm, quanti cm misura l'altro lato del rettangolo?
+Un lato di un rettangolo è lungo $a cm e il suo perimetro è 2*($a+$b) cm, quanti cm² misura l'area del rettangolo?

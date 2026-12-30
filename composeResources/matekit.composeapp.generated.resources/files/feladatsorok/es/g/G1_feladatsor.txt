@@ -1,0 +1,6 @@
+¿Cuántos grados mide un ángulo recto?
+¿Cuántos grados mide un ángulo llano?
+¿Cuánto es la suma de los ángulos interiores de un triángulo? (¡Indica un número!)
+¿Cuántos cm mide el diámetro de un círculo de 3 cm de radio?
+¿Cuántos cm mide el perímetro de un cuadrado de 10 cm de lado?
+¿Cuántos cm² mide el área de un cuadrado de 10 cm de lado?

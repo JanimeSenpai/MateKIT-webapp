@@ -1,0 +1,5 @@
+Jedna przyprostokątna trójkąta prostokątnego ma długość $a cm, a druga $b cm. Ile cm ma przeciwprostokątna?
+Jedna przyprostokątna trójkąta prostokątnego ma długość $a cm, a druga $b cm. Ile cm wynosi jego obwód?
+Jedna przyprostokątna trójkąta prostokątnego ma długość $a cm, a druga $b cm. Ile cm² wynosi jego pole?
+Jedna przyprostokątna trójkąta prostokątnego ma długość $a cm, a jego pole wynosi $a*$b/2 cm². Ile cm ma druga przyprostokątna?
+Jedna przyprostokątna trójkąta prostokątnego ma długość $a cm, a jego pole wynosi $a*$b/2 cm². Ile cm wynosi jego obwód?

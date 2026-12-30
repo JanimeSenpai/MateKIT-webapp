@@ -1,0 +1,5 @@
+¿Cuántos números de 2 cifras son divisibles por 3?
+¿Cuántos números de 3 cifras son divisibles por 3?
+¿Cuántos números de 3 cifras no contienen el dígito 9?
+¿Cuántos números pares de cuatro cifras hay?
+¿Cuántos números de 3 cifras están formados solo por dígitos pares?

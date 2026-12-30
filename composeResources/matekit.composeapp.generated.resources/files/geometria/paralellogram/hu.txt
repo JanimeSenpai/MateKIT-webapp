@@ -1,0 +1,3 @@
+Egy paralelogramma egyik oldala $a cm hosszú, az oldalhoz tartozó magassága $b cm, hány cm² a területe?
+Egy paralelogramma egyik oldala $a, másik $b cm hosszú, hány cm a kerülete?
+Egy paralelogramma egyik oldala $a cm hosszú, területe $a*$b cm², mennyi az adott oldalhoz tartozó magassága?

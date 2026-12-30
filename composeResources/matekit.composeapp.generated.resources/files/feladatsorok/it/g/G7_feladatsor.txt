@@ -1,0 +1,6 @@
+Vuoi incorniciare un'immagine 10*15 con un listello largo 2 cm in modo che tutta l'immagine sia visibile. Quanti cm di listello servono per realizzare la cornice? (Listello a sezione rettangolare semplice) (Inserisci un numero!)
+Costruiamo una torre con 3 cubi di spigolo 4 cm. Quanti centimetri quadrati è la superficie totale di questo solido? (Inserisci un numero!)
+Una scatola aperta in alto ha pareti spesse 1 cm. Le dimensioni esterne sono: larghezza 20 cm, lunghezza 10 cm, altezza 8 cm. Quanti centimetri cubi è il suo volume interno?
+0,2 decimetri cubi + 2 metri cubi = ? centimetri cubi
+0,4 decimetri quadrati + 1 metro quadrato = ? centimetri quadrati
+Il volume di un cubo è 1 litro; quanti cm misura il suo spigolo? (spessore parete=0) (Inserisci un numero!)

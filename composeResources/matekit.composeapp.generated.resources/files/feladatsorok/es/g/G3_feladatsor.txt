@@ -1,0 +1,8 @@
+¿Cuánto es la suma de los ángulos interiores de un cuadrilátero? (¡Indica un número!)
+¿Cuánto es la suma de los ángulos interiores de un pentágono? (¡Indica un número!)
+¿Cuánto es la suma de los ángulos exteriores de un cuadrilátero? (¡Indica un número!)
+¿Cuánto es la suma de los ángulos exteriores de un pentágono? (¡Indica un número!)
+¿Cuántos cm mide la cuerda más larga de un círculo de 4 cm de radio? (¡Indica un número!)
+¿Puede un triángulo tener dos ángulos rectos? (S: sí, N: no)
+¿Pueden los lados de un triángulo medir 3 cm, 2 cm y 5 cm? (S: sí, N: no)
+¿Cuántos cm mide el perímetro de un triángulo equilátero de 8 cm de lado? (¡Indica un número!)

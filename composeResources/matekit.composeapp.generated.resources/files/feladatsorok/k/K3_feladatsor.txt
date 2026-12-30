@@ -1,0 +1,4 @@
+Hány kétjegyű szám van?
+Hány kétjegyű páros szám van?
+Hánykétjegyű öttel osztható szám van?
+Hány 2 jegyű 2-re végződő szám van?

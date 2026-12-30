@@ -1,0 +1,3 @@
+Una base di un trapezio misura $a cm, l'altra base $c cm e l'altezza $b cm. Quanti cm² misura la sua area?
+Una base di un trapezio misura $a cm, l'altra base $c cm e la sua area è ($a+$c)/2*$b cm², quanti cm misura la sua altezza?
+Una base di un trapezio misura $a cm, la sua altezza $b cm e la sua area è ($a+$c)/2*$b cm², quanti cm misura l'altra base?

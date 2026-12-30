@@ -1,0 +1,8 @@
+Gli spigoli di un parallelepipedo rettangolo sono lunghi $a, $b e $c cm, quanti cm² misura la sua superficie totale?
+Gli spigoli di un parallelepipedo rettangolo sono lunghi $a, $b e $c cm, quanti cm³ misura il suo volume?
+Due spigoli di un parallelepipedo rettangolo sono lunghi $a e $b cm, la sua superficie totale è di 2*($a*$b+$b*$c+$c*$a) cm², quanti cm misura il terzo spigolo?
+Due spigoli di un parallelepipedo rettangolo sono lunghi $a e $b cm, il suo volume è di $a*$b*$c cm³, quanti cm misura il terzo spigolo?
+Due spigoli di un parallelepipedo rettangolo sono lunghi $a e $b cm, la sua superficie totale è di 2*($a*$b+$b*$c+$c*$a) cm², quanti cm³ misura il suo volume?
+Due spigoli di un parallelepipedo rettangolo sono lunghi $a e $b cm, il suo volume è di $a*$b*$c cm³, quanti cm² misura la sua superficie totale?
+Due spigoli di un parallelepipedo rettangolo sono lunghi $a e $b cm, la sua superficie totale è di 2*($a*$b+$b*$c+$c*$a) cm², quanti cm misura il terzo spigolo?
+Due spigoli di un parallelepipedo rettangolo sono lunghi $a e $b cm, il suo volume è di $a*$b*$c cm³, quanti cm misura il terzo spigolo?

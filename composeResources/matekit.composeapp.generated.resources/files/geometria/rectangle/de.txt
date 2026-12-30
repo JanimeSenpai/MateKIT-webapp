@@ -1,0 +1,6 @@
+Eine Seite eines Rechtecks ist $a cm lang und die andere Seite ist $b cm lang. Wie viele cm ist der Umfang des Rechtecks?
+Eine Seite eines Rechtecks ist $a cm lang und die andere Seite ist $b cm lang. Wie viele cm² beträgt die Fläche des Rechtecks?
+Eine Seite eines Rechtecks ist $a cm lang, sein Flächeninhalt ist $a*$b cm², wie viel cm beträgt der Umfang der anderen Seite des Rechtecks?
+Eine Seite eines Rechtecks ist $a cm lang, sein Flächeninhalt ist $a*$b cm², wie viel cm misst der Umfang des Rechtecks?
+Eine Seite eines Rechtecks ist $a cm lang, sein Umfang beträgt 2*($a+$b) cm, wie viel cm ist die andere Seite des Rechtecks?
+Eine Seite eines Rechtecks ist $a cm lang, sein Umfang beträgt 2*($a+$b) cm. Wie viel cm² beträgt der Flächeninhalt des Rechtecks?

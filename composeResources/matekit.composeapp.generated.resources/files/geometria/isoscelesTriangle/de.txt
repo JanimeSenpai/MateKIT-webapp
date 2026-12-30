@@ -1,0 +1,4 @@
+Die Basis eines gleichschenkligen Dreiecks ist $a cm, die Höhe zur Basis ist $b Zentimeter, wie viel cm ist der Schenkel?
+Die Basis eines gleichschenkligen Dreiecks ist $a cm, der Flächeninhalt ist $a*$b/2 cm², wie viel cm ist die Höhe zur Basis?
+Die Basis eines gleichschenkligen Dreiecks ist $a*2 cm, der Flächeninhalt ist $a*$b/2 cm², wie viel cm ist der Schenkel?
+Ein gleichschenkliges Dreieck hat eine Basis von $a cm und einen Schenkel der Länge $b cm. Wie viel cm beträgt der Umfang des Dreiecks?

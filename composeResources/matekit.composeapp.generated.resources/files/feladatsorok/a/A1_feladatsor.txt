@@ -1,0 +1,7 @@
+Az "AAABB" betűk hányad része "A"?
+Mennyi 1/3+1/3? (A legegyszerűbb közönséges tört alakot adja meg!)
+Mennyi 5/5+7/5? (A legegyszerűbb közönséges tört alakot adja meg!)
+Mennyi 9/4-3/4? (A legegyszerűbb közönséges tört alakot adja meg!)
+1/2=?/4 (Egy számot adjon meg)
+1/2=?/100 (Egy számot adjon meg)
+3/5=?/100 (Egy számot adjon meg)

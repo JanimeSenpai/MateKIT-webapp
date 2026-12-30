@@ -1,0 +1,5 @@
+One leg of a right triangle is $a cm long and the other is $b cm long, how many cm is its hypotenuse?
+One leg of a right triangle is $a cm long and the other is $b cm long, how many cm is its circumference?
+One leg of a right triangle is $a cm long and the other is $b cm long, how many cm² is its area?
+One leg of a right triangle is $a cm long, its area is $a*$b/2 cm², how many cm long is the other leg?
+One leg of a right triangle is $a cm long, ist area is $a*$b/2 cm², how many cm is its perimeter?

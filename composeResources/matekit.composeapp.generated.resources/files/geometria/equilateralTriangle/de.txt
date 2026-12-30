@@ -1,0 +1,2 @@
+Die Seite eines regelmäßigen Dreiecks ist $a cm. Wie viel cm ist sein Umfang?
+Ein regelmäßiges Dreieck hat einen Umfang von $3*$a cm. Wie viel cm sind die Seiten?

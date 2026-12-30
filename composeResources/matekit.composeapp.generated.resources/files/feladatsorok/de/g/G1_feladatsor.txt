@@ -1,0 +1,6 @@
+Wie viele Grad hat ein rechter Winkel?
+Wie viele Grad hat ein gestreckter Winkel?
+Wie groß ist die Summe der Innenwinkel eines Dreiecks? (Geben Sie eine Zahl an!)
+Wie viele cm beträgt der Durchmesser eines Kreises mit einem Radius von 3 cm?
+Wie viele cm beträgt der Umfang eines Quadrats mit einer Seitenlänge von 10 cm?
+Wie viele cm² beträgt der Flächeninhalt eines Quadrats mit einer Seitenlänge von 10 cm?

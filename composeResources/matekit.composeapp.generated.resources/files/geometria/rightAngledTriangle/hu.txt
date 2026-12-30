@@ -1,0 +1,5 @@
+Egy derékszögű háromszög egyik befogója $a cm hosszú, a másik $b cm hosszú, hány cm az átfogója?
+Egy derékszögű háromszög egyik befogója $a cm hosszú, a másik $b cm hosszú, hány cm a kerülete?
+Egy derékszögű háromszög egyik befogója $a cm hosszú, a másik $b cm hosszú, hány cm² a területe?
+Egy derékszögű háromszög egyik befogója $a cm hosszú, területe $a*$b/2 cm², hány cm a másik befogója?
+Egy derékszögű háromszög egyik befogója $a cm hosszú, területe $a*$b/2 cm², hány cm a kerülete?

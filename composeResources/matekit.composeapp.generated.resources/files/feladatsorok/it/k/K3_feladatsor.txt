@@ -1,0 +1,4 @@
+Quanti numeri di due cifre ci sono?
+Quanti numeri pari di due cifre ci sono?
+Quanti numeri di due cifre divisibili per cinque ci sono?
+Quanti numeri di 2 cifre che finiscono per 2 ci sono?

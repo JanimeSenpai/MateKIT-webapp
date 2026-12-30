@@ -1,0 +1,6 @@
+One side of a rectangle is $a cm long and the other side is $b cm long, how many cm is the perimeter of the rectangle?
+One side of a rectangle is $a cm long and the other side is $b cm long, how many cm² is the area of the rectangle?
+One side of a rectangle is $a cm long, its area is $a*$b cm², how many cm the other side of the rectangle?
+One side of a rectangle is $a cm long, its area is $a*$b cm², how many cm is the perimeter of the rectangle?
+One side of a rectangle is $a cm long, its perimeter is 2*($a+$b) cm, how many cm is the other side of the rectangle?
+One side of a rectangle is $a cm long, its perimeter is 2*($a+$b) cm, how many cm² is the area of the rectangle?

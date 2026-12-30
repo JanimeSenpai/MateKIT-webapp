@@ -1,0 +1,3 @@
+Egy rombusz oldala $a cm, hány cm a kerülete?
+Egy rombusz oldala $a cm, magassága $b cm, hány cm² a területe?
+Egy rombusz egyik átlója $a, a másik $b cm hosszú. Hány cm² a területe?

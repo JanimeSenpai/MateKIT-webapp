@@ -1,0 +1,3 @@
+Hány 3 jegyű szám van, melynek jegyei különbözőek?
+Hány 3 jegyű szám tartalmaz 8-as számjegyet?
+Hányféleképp lehet 6 embert 2 csoportra osztani?

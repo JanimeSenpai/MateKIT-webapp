@@ -1,0 +1,6 @@
+Quanti gradi misura un angolo retto?
+Quanti gradi misura un angolo piatto?
+Quanto vale la somma degli angoli interni di un triangolo? (Inserisci un numero!)
+Quanti cm è il diametro di una circonferenza di raggio 3 cm?
+Quanti cm è il perimetro di un quadrato di lato 10 cm?
+Quanti cm² è l'area di un quadrato di lato 10 cm?

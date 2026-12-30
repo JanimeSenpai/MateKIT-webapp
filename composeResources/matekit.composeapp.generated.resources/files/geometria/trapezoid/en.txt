@@ -1,0 +1,3 @@
+One base of a trapezoid is $a cm long, the other base is $c cm long, and its height is $b cm. How many cm² is its area?
+One base of a trapezoid is $a cm long, the other base is $c cm long, its area is ($a+$c)/2*$b cm², how many cm is its height?
+One base of a trapezoid is $a cm long, its height is $b cm, its area is ($a+$c)/2*$b cm², how many cm is the other base?

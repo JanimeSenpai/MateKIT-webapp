@@ -1,0 +1,3 @@
+Egy trapéz egyik alapja $a cm hosszú, a másik alapja $c cm hosszú, magassága $b cm. Hány cm² a területe?
+Egy trapéz egyik alapja $a cm hosszú, a másik alapja $c cm hosszú, területe ($a+$c)/2*$b cm², hány cm a magassága?
+Egy trapéz egyik alapja $a cm hosszú, a magassága $b cm, területe ($a+$c)/2*$b cm², hány cm a másik alapja?

@@ -1,0 +1,3 @@
+Wie viele 3-stellige Zahlen gibt es, deren Ziffern alle verschieden sind?
+Wie viele 3-stellige Zahlen enthalten die Ziffer 8?
+Auf wie viele Arten kann man 6 Personen in 2 Gruppen aufteilen?

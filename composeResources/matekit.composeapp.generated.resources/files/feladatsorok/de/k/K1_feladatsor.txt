@@ -1,0 +1,6 @@
+Auf wie viele Arten kann man aus 9 Kindern eines auswählen?
+Auf wie viele Arten kann man 3 Kinder in einer Reihe aufstellen?
+Auf wie viele Arten kann man aus den Ziffern 1, 2, 3 eine dreistellige Zahl bilden?
+Auf wie viele Arten kann man aus den Ziffern 1, 2, 2 eine dreistellige Zahl bilden?
+Auf wie viele Arten kann man aus den Ziffern 1, 2, 0 eine dreistellige Zahl bilden?
+Auf wie viele Arten kann man aus 4 Kindern 2 auswählen?

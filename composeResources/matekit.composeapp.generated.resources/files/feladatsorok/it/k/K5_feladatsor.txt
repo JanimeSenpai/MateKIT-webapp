@@ -1,0 +1,5 @@
+Quanti numeri di 2 cifre divisibili per 3 ci sono?
+Quanti numeri di 3 cifre divisibili per 3 ci sono?
+Quanti numeri di 3 cifre non contengono la cifra 9?
+Quanti numeri pari di quattro cifre ci sono?
+Quanti numeri di 3 cifre sono composti solo da cifre pari?

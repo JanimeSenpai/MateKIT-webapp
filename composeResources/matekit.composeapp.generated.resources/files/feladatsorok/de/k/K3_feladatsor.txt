@@ -1,0 +1,4 @@
+Wie viele zweistellige Zahlen gibt es?
+Wie viele zweistellige gerade Zahlen gibt es?
+Wie viele zweistellige durch fünf teilbare Zahlen gibt es?
+Wie viele 2-stellige Zahlen gibt es, die auf 2 enden?

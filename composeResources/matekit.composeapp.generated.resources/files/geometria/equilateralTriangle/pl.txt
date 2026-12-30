@@ -1,0 +1,2 @@
+Bok trójkąta równobocznego ma długość $a cm. Ile cm wynosi jego obwód?
+Obwód trójkąta równobocznego wynosi 3*$a cm. Ile cm ma długość jego boku?

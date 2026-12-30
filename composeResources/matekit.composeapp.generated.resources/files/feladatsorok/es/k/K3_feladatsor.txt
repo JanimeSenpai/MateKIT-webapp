@@ -1,0 +1,4 @@
+¿Cuántos números de dos cifras hay?
+¿Cuántos números pares de dos cifras hay?
+¿Cuántos números de dos cifras divisibles por 5 hay?
+¿Cuántos números de 2 cifras terminan en 2?

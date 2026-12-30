@@ -1,0 +1,4 @@
+Egy egyenlő szárú háromszög alapja $a cm, az alaphoz tartozó magassága $b centiméter, hány cm a szára?
+Egy egyenlő szárú háromszög alapja $a cm, területe $a*$b/2 cm², hány cm az alaphoz tartozó magassága?
+Egy egyenlő szárú háromszög alapja $a*2 cm, területe $a*$b/2 cm², hány cm a szára?
+Egy egyenlő szárú háromszög alapja $a cm, szárai $b cm hosszúak. Hány cm a háromszög kerülete?

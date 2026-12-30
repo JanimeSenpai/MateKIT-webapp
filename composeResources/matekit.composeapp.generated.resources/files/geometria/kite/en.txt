@@ -1,0 +1,2 @@
+The two diagonals of a deltoid  are $a and $b cm long, how many cm² is its area?
+The two sides of a deltoid are $a and $b cm long, how many cm is the perimeter?

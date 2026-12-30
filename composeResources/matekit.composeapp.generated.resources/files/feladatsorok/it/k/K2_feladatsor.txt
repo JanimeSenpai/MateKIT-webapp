@@ -1,0 +1,4 @@
+In quanti modi si possono mettere in fila 4 bambini?
+In quanti modi si possono disporre in fila le lettere AABB?
+Voglio comprare 5 rose, disponibili in giallo e rosso. In quanti modi diversi posso scegliere il mazzo?
+In quanti modi si possono scegliere 2 bambini tra 5?

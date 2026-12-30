@@ -1,0 +1,5 @@
+In einer Gesellschaft von 10 Personen schüttelt jeder jedem die Hand. Wie viele Händedrücke gibt es insgesamt?
+Auf wie viele Arten können 5 Ehepaare nebeneinander sitzen, wenn die Paare jeweils zusammensitzen?
+In einer Gesellschaft sind 11 Personen, jeder gibt jedem 2 Küsschen. Wie viele Küsschen werden insgesamt gegeben?
+Auf wie viele Arten kann man 100 Ft mit den üblichen ungarischen Münzen bezahlen?
+Auf wie viele Arten lässt sich 11 als Summe von 3 positiven ganzen Zahlen darstellen? (Ohne Berücksichtigung der Reihenfolge.)

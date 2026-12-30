@@ -1,0 +1,4 @@
+Boki trójkąta mają długości $a, $b i $c cm. Ile cm wynosi jego obwód?
+Bok trójkąta ma długość $a cm, a wysokość opuszczona na ten bok ma $b cm. Ile cm² wynosi jego pole?
+Bok trójkąta ma długość $a cm, a jego pole wynosi $a*$b/2 cm². Ile cm wynosi wysokość opuszczona na ten bok?
+Dwa boki trójkąta mają długości $a i $b cm, a jego obwód wynosi $a+$b+$c cm. Ile cm ma trzeci bok?

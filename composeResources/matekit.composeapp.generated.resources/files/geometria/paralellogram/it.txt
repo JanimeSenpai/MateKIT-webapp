@@ -1,0 +1,3 @@
+Un lato di un parallelogramma è lungo $a cm e l'altezza relativa a esso è di $b cm. Qual è l'area del parallelogramma in centimetri quadrati?
+Un lato di un parallelogramma misura $a cm e l'altro $b cm, quanti cm misura il suo perimetro?
+Dato un parallelogramma con il lato A lungo $a cm e area $a*$b cm², quanto misura l'altezza relativa al lato A?

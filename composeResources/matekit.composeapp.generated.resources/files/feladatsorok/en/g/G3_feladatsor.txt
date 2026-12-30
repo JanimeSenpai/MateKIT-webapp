@@ -1,0 +1,8 @@
+What is the sum of the interior angles of a quadrilateral? (Enter a single number!)
+What is the sum of the interior angles of a pentagon? (Enter a single number!)
+What is the sum of the exterior angles of a quadrilateral? (Enter a single number!)
+What is the sum of the exterior angles of a pentagon? (Enter a single number!)
+What is the length in cm of the longest chord of a circle with a radius of 4 cm? (Enter a single number!)
+Can a triangle have two right angles? (Y: yes, N: no)
+Can the sides of a triangle be 3 cm, 2 cm, and 5 cm? (Y: yes, N: no)
+What is the perimeter in cm of an equilateral triangle with a side length of 8 cm? (Enter a single number!)

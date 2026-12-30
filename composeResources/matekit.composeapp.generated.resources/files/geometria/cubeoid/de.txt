@@ -1,0 +1,8 @@
+Die Seiten $a, $b und $c eines Quaders sind cm lang. Wie viel cm² beträgt seine Oberfläche?
+Die Seiten $a, $b und $c eines Quaders sind cm lang. Wie viel cm³ beträgt sein Volumen?
+Die beiden Seiten $a und $b eines Quaders sind cm lang. Seine Oberfläche ist 2*($a*$b+$b*$c+$c*$a) cm². Wie viel cm ist die dritte Seite?
+Die beiden Seiten eines Quaders sind $a und $b cm lang, sein Volumen ist $a*$b*$c cm³, wie viel cm beträgt die dritte Seite?
+Die beiden Seiten eines Quaders sind $a und $b cm lang, seine Oberfläche ist 2*($a*$b+$b*$c+$c*$a) cm², wie viel cm³ beträgt sein Volumen?
+Die beiden Seiten eines Quaders sind $a und $b cm lang, sein Volumen ist $a*$b*$c cm³, wie viel cm² ist seine Oberfläche?
+Zwei Seiten eines Quaders sind $a und $b cm lang, seine Oberfläche ist 2*($a*$b+$b*$c+$c*$a) cm², wie viele cm ist die dritte Seite?
+Die beiden Seiten eines Quaders sind $a und $b cm lang, sein Volumen ist $a*$b*$c cm³, wie viel cm misst die dritte Seite?

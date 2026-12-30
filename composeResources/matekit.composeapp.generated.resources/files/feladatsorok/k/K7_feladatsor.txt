@@ -1,0 +1,5 @@
+Egy 10 fős társaságban mindenki kezet fog mindenkivel. Hány kézfogás történik összesen?
+5 házaspár hányféleképp ülhet egymás mellé, ha a párok egymás mellett ülnek?
+Egy társaságban 11 ember van, mindenki mindenkinek 2 puszit ad. Hány puszit adnak  összesen?
+Hányféleképpen fizethetünk ki 100 Ft-ot a szokásos érmékkel?
+Hányféleképp bontható 3 db pozitív egész szám összegére a 11? (Sorrendtől eltekintve.)

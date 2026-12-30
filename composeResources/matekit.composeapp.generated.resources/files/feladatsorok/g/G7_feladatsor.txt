@@ -1,0 +1,6 @@
+10*15-ös képet szeretne keretezni 2 cm vastag léccel, hogy az  egész kép látsszon. Hány cm hosszú lécből tudna keretet készíteni? (Sima téglalap keresztmetszetű léc) (Egy számot adjon meg!)
+3 db 4 cm élű kockából tornyot építünk. Hány négyzetcentiméter ennek a testnek a felszíne? (Egy számot adjon meg!)
+Felülről nyitott doboz fala 1 cm vastag. Külső méretei: szélesség: 20 cm, hoszúság: 10 cm, magasság: 8 cm. Hány köbcentiméter a belső térfogata?
+0,2 köbdeciméter + 2 köbméter= ? Köbcentiméter
+0,4 négyzetdeciméter + 1 négyzetméter= ? négyzetcentiméter
+Egy kocka térfogata 1 liter, hány cm az éle? (falvastagság=0) (Egy számot adjon meg!)

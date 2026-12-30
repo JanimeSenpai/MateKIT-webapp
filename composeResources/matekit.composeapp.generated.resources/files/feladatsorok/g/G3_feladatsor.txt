@@ -1,0 +1,8 @@
+Mennyi a négyszög belső szögeinek összege? (Egy számot adjon meg!)
+Mennyi az ötszög belső szögeinek összege? (Egy számot adjon meg!)
+Mennyi a négyszög külső szögeinek összege? (Egy számot adjon meg!)
+Mennyi az ötszög külső szögeinek összege? (Egy számot adjon meg!)
+Hány cm a 4 cm sugarú kör leghosszabb húrja? (Egy számot adjon meg!)
+Lehet-e egy háromszögnek kettő derékszöge? (I:igen, N:nem)
+Lehetnek-e egy háromszög oldalai 3 cm, 2 cm, és 5 cm? (I:igen, N:nem)
+Hány cm egy 8 cm oldalú szabályos háromszög kerülete? (Egy számot adjon meg!)

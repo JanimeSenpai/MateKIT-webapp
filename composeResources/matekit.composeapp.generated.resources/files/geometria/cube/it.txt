@@ -1,0 +1,2 @@
+Lo spigolo di un cubo è lungo $a cm, quanti cm² misura la sua superficie totale?
+Lo spigolo di un cubo è lungo $a cm, quanti cm³ misura il suo volume?

@@ -1,0 +1,2 @@
+Egy kocka egy oldala $a cm hosszú, hány cm² a felülete?
+Egy kocka egy oldala $a cm hosszú, hány cm³ a térfogata?

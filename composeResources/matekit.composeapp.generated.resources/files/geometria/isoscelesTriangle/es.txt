@@ -1,0 +1,4 @@
+La base de un triángulo isósceles mide $a cm y la altura correspondiente a la base mide $b cm. ¿Cuántos cm miden los lados iguales?
+La base de un triángulo isósceles mide $a cm y su área es de $a*$b/2 cm². ¿Cuántos cm mide la altura?
+La base de un triángulo isósceles mide $a*2 cm y su área es de $a*$b/2 cm². ¿Cuántos cm miden los lados iguales?
+La base de un triángulo isósceles mide $a cm y sus lados iguales miden $b cm. ¿Cuántos cm mide el perímetro del triángulo?

@@ -1,0 +1,3 @@
+Jedna podstawa trapezu ma długość $a cm, druga podstawa ma $c cm, a wysokość wynosi $b cm. Ile cm² wynosi jego pole?
+Jedna podstawa trapezu ma długość $a cm, druga podstawa ma $c cm, a jego pole wynosi ($a+$c)/2*$b cm². Ile cm wynosi jego wysokość?
+Jedna podstawa trapezu ma długość $a cm, jego wysokość wynosi $b cm, a pole wynosi ($a+$c)/2*$b cm². Ile cm ma druga podstawa?

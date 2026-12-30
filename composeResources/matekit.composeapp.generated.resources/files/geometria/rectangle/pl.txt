@@ -1,0 +1,6 @@
+Jeden bok prostokąta ma długość $a cm, a drugi $b cm. Ile cm wynosi obwód tego prostokąta?
+Jeden bok prostokąta ma długość $a cm, a drugi $b cm. Ile cm² wynosi pole tego prostokąta?
+Jeden bok prostokąta ma długość $a cm, a jego pole wynosi $a*$b cm². Ile cm ma drugi bok prostokąta?
+Jeden bok prostokąta ma długość $a cm, a jego pole wynosi $a*$b cm². Ile cm wynosi obwód prostokąta?
+Jeden bok prostokąta ma długość $a cm, a jego obwód wynosi 2*($a+$b) cm. Ile cm ma drugi bok prostokąta?
+Jeden bok prostokąta ma długość $a cm, a jego obwód wynosi 2*($a+$b) cm. Ile cm² wynosi pole prostokąta?

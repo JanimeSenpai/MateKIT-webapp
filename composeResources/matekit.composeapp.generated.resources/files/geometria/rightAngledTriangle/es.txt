@@ -1,0 +1,5 @@
+Los catetos de un triángulo rectángulo miden $a cm y $b cm. ¿Cuántos cm mide la hipotenusa?
+Los catetos de un triángulo rectángulo miden $a cm y $b cm. ¿De cuántos cm es su perímetro?
+Los catetos de un triángulo rectángulo miden $a cm y $b cm. ¿De cuántos cm2 es su área?
+Uno de los catetos de un triángulo rectángulo mide $a cm, su área es de $a*$b/2 cm². ¿Cuántos cm mide el otro cateto?
+Uno de los catetos de un triángulo rectángulo mide $a cm, su área es de $a*$b/2 cm². ¿De cuántos cm es su perímetro?

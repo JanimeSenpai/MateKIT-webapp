@@ -1,0 +1,6 @@
+Ein 10*15 Bild soll mit einer 2 cm breiten Leiste so eingerahmt werden, dass das ganze Bild sichtbar bleibt. Wie viele cm Leiste werden für den Rahmen benötigt? (Einfache Leiste mit rechteckigem Querschnitt) (Geben Sie eine Zahl an!)
+Aus 3 Würfeln mit einer Kantenlänge von 4 cm wird ein Turm gebaut. Wie viele Quadratzentimeter beträgt der Oberflächeninhalt dieses Körpers? (Geben Sie eine Zahl an!)
+Die Wand einer oben offenen Schachtel ist 1 cm dick. Ihre Außenmaße sind: Breite: 20 cm, Länge: 10 cm, Höhe: 8 cm. Wie viele Kubikzentimeter beträgt ihr Innenvolumen?
+0,2 Kubikdezimeter + 2 Kubikmeter= ? Kubikzentimeter
+0,4 Quadratdezimeter + 1 Quadratmeter= ? Quadratzentimeter
+Das Volumen eines Würfels beträgt 1 Liter, wie viele cm beträgt seine Kante? (Wandstärke=0) (Geben Sie eine Zahl an!)

@@ -1,0 +1,2 @@
+Le due diagonali di un deltoide sono lunghe $a e $b cm, quanti cm² misura la sua area?
+I due lati di un deltoide sono lunghi $a e $b cm, quanti cm misura il suo perimetro?

@@ -1,0 +1,6 @@
+Hányféleképpen lehet 9 gyerekből egyet választani?
+Hányféleképpen lehet 3 gyereket sorba állítani?
+Hányféleképpen lehet az 1, 2, 3 számokból háromjegyű számot készíteni?
+Hányféleképpen lehet az 1, 2, 2 számokból háromjegyű számot készíteni?
+Hányféleképpen lehet az 1, 2, 0 számokból háromjegyű számot készíteni?
+Hányféleképpen lehet 4 gyerekből 2-t kiválasztani?

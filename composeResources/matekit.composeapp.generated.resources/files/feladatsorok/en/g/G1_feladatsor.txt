@@ -1,0 +1,6 @@
+How many degrees is a right angle?
+How many degrees is a straight angle?
+What is the sum of the interior angles of a triangle? (Enter a single number!)
+What is the diameter in cm of a circle with a radius of 3 cm?
+What is the perimeter in cm of a square with a side length of 10 cm?
+What is the area in cm² of a square with a side length of 10 cm?

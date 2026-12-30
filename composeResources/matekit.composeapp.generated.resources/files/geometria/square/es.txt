@@ -1,0 +1,6 @@
+¿De cuántos cm es el perímetro de un cuadrado de $a cm de lado? 
+¿De cuántos cm2 es el área de un cuadrado de $a cm de lado? 
+El área de un cuadrado es de $a*$a cm². ¿Cuántos cm mide su lado?
+El perímetro de un cuadrado es de 4*$a cm. ¿Cuántos cm mide su lado?
+El perímetro de un cuadrado es de 4*$a cm. ¿De cuántos cm2 es su área?
+El área de un cuadrado es de $a*$a cm². ¿De cuántos cm es su perímetro?

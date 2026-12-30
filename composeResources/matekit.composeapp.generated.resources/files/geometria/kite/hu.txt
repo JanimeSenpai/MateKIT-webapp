@@ -1,0 +1,2 @@
+Egy deltoid két átlója $a és $b cm hosszú, hány cm² a területe?
+Egy deltoid két oldala $a és $b cm hosszú, hány cm a kerülete?

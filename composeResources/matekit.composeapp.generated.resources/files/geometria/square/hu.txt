@@ -1,0 +1,6 @@
+Egy négyzet egy oldala $a cm hosszú, hány cm a kerülete?
+Egy négyzet egy oldala $a cm hosszú, hány cm² a területe?
+Egy négyzet területe $a*$a cm², hány cm az oldala?
+Egy négyzet kerülete 4*$a cm, hány cm az oldala?
+Egy négyzet kerülete 4*$a cm, hány cm² a területe?
+Egy négyzet területe $a*$a cm², hány cm a kerülete?

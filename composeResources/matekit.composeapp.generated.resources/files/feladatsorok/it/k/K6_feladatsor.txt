@@ -1,0 +1,3 @@
+Quanti numeri di 3 cifre hanno tutte le cifre diverse?
+Quanti numeri di 3 cifre contengono la cifra 8?
+In quanti modi si possono dividere 6 persone in 2 gruppi?

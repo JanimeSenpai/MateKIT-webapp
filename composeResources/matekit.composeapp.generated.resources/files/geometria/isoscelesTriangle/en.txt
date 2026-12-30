@@ -1,0 +1,4 @@
+The base of an isosceles triangle is $a cm, the height of the base is $b centimetres, how many cm is the stem?
+Given an isosceles triangle with base length $a and area $a*$b/2 cm² what is the height?
+The base of an isosceles triangle is $a*2 cm, and the area is $a*$b/2 cm², how many cm is the stem?
+An isosceles triangle has a base of $a cm and its stems length is $b cm. How many cm is the perimeter of the triangle?

@@ -1,0 +1,2 @@
+Egy szabályos háromszög egyik oldala $a cm, hány cm a kerülete?
+Egy szabályos háromszög kerülete 3*$a cm, hány cm az oldala?

@@ -1,0 +1,5 @@
+Mi a neve az olyan négyszögnek, melynek van párhuzamos oldalpárja?
+Mi a neve a kör középpontját és a körvonal egy pontját összekötő szakasznak?
+Hogyan számoljuk az a és b oldalú téglalap területét? A: 2(a+b) B: a*b C:(a+b)*(a+b) D: 2ab/2  (Egy nagybetűt adjon meg!)
+Hány köbcentiméter a 8 cm élű kocka térfogata? (Egy számot adjon meg!)
+Hány négyzetcentiméter a 8 cm élű kocka felszíne? (Egy számot adjon meg!)

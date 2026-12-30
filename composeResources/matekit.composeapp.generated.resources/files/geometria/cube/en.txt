@@ -1,0 +1,2 @@
+One side of a cube is $a cm long, how many cm² is its surface area?
+One side of a cube is $a cm long, how many cm³ is its volume?

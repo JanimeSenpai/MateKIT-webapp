@@ -1,0 +1,5 @@
+TRAPEZ
+PROMIEŃ
+B
+512
+384

@@ -1,0 +1,8 @@
+Wie groß ist die Summe der Innenwinkel eines Vierecks? (Geben Sie eine Zahl an!)
+Wie groß ist die Summe der Innenwinkel eines Fünfecks? (Geben Sie eine Zahl an!)
+Wie groß ist die Summe der Außenwinkel eines Vierecks? (Geben Sie eine Zahl an!)
+Wie groß ist die Summe der Außenwinkel eines Fünfecks? (Geben Sie eine Zahl an!)
+Wie viele cm ist die längste Sehne eines Kreises mit einem Radius von 4 cm lang? (Geben Sie eine Zahl an!)
+Kann ein Dreieck zwei rechte Winkel haben? (J: Ja, N: Nein)
+Können die Seiten eines Dreiecks 3 cm, 2 cm und 5 cm lang sein? (J: Ja, N: Nein)
+Wie viele cm beträgt der Umfang eines gleichseitigen Dreiecks mit einer Seitenlänge von 8 cm? (Geben Sie eine Zahl an!)

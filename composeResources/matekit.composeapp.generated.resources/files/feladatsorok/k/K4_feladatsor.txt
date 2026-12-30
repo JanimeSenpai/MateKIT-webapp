@@ -1,0 +1,3 @@
+Hányféleképpen lehet 6 féle fagylaltból 2-t választani?
+Hányféleképpen lehet 7 malacból 3-at levágni?
+Hányféleképpen lehet 10 emberből egy titkárt és egy elnököt választani? (nem lehet ugyan az)

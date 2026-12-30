@@ -1,0 +1,2 @@
+Die beiden Diagonalen eines Deltoids sind $a und $b cm lang. Wie viel cm² beträgt seine Flächeninhalt?
+Die beiden Seiten eines Deltoids sind $a und $b cm lang. Wie viel cm beträgt sein Umfang?

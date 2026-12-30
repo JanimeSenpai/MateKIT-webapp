@@ -1,0 +1,3 @@
+Auf wie viele Arten kann man aus 6 Eissorten 2 auswählen?
+Auf wie viele Arten kann man aus 7 Ferkeln 3 schlachten?
+Auf wie viele Arten kann man aus 10 Personen einen Schriftführer und einen Vorsitzenden wählen? (Es darf nicht dieselbe Person sein.)

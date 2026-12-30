@@ -1,0 +1,8 @@
+Quanti cm è il lato di un quadrato con area di 81 centimetri quadrati? (Inserisci un numero!)
+Quanti cm è un lato di un esagono regolare con perimetro di 72 cm? (Inserisci un numero!)
+Quanti gradi misura un angolo interno di un esagono regolare? (Inserisci un numero!)
+Quante diagonali ha un esagono regolare?
+Quante diagonali ha un ettagono regolare?
+Quanti cm è il perimetro di un rettangolo di lati 7 cm e 9 cm? (Inserisci un numero!)
+Quanti cm² è l'area di un rettangolo di lati 7 cm e 9 cm? (Inserisci un numero!)
+Quanti centimetri quadrati è l'area di un triangolo rettangolo con cateti di 8 cm e 10 cm? (Inserisci un numero!)

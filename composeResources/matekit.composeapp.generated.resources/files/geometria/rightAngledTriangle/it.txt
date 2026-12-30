@@ -1,0 +1,5 @@
+Un cateto di un triangolo rettangolo è lungo $a cm e l'altro $b cm, quanti cm misura l'ipotenusa?
+Un cateto di un triangolo rettangolo è lungo $a cm e l'altro $b cm, quanti cm misura il perimetro?
+Un cateto di un triangolo rettangolo è lungo $a cm e l'altro $b cm, quanti cm² misura la sua area?
+Un cateto di un triangolo rettangolo è lungo $a cm e la sua area è $a*$b/2 cm², quanti cm misura l'altro cateto?
+Un cateto di un triangolo rettangolo è lungo $a cm e la sua area è $a*$b/2 cm², quanti cm misura il perimetro?

@@ -1,0 +1,5 @@
+W towarzystwie liczącym 10 osób każdy wita się uściskiem dłoni z każdym. Ile uścisków dłoni nastąpi łącznie?
+Na ile sposobów może usiąść obok siebie 5 małżeństw, jeśli małżonkowie siedzą obok siebie?
+W towarzystwie jest 11 osób, każdy daje każdemu 2 buziaki. Ile buziaków dadzą łącznie?
+Na ile sposobów można zapłacić 100 Ft standardowymi węgierskimi monetami?
+Na ile sposobów można rozłożyć liczbę 11 na sumę 3 dodatnich liczb całkowitych? (Bez względu na kolejność.)

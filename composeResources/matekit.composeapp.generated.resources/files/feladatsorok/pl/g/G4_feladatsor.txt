@@ -1,0 +1,8 @@
+Ile cm ma bok kwadratu o polu 81 centymetrów kwadratowych? (Podaj jedną liczbę!)
+Ile cm ma jeden bok sześciokąta foremnego o obwodzie 72 cm? (Podaj jedną liczbę!)
+Ile stopni ma jeden kąt sześciokąta foremnego? (Podaj jedną liczbę!)
+Ile przekątnych ma sześciokąt foremny?
+Ile przekątnych ma siedmiokąt foremny?
+Ile cm wynosi obwód prostokąta o bokach 7 cm i 9 cm? (Podaj jedną liczbę!)
+Ile cm² wynosi pole prostokąta o bokach 7 cm i 9 cm? (Podaj jedną liczbę!)
+Ile centymetrów kwadratowych wynosi pole trójkąta prostokątnego o przyprostokątnych 8 cm i 10 cm? (Podaj jedną liczbę!)

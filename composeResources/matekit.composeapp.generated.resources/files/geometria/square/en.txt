@@ -1,0 +1,6 @@
+A side of a square is $a cm long, how many cm is its perimeter?
+A side of a square is $a cm long, how many cm² is its area?
+A square has an area of $a*$a cm², how many cm is its side?
+The perimeter of a square is 4*$a cm, how many cm are its sides?
+The perimeter of a square is 4*$a cm, how many cm² is its area?
+The area of a square is $a*$a cm², how many cm is its perimeter?

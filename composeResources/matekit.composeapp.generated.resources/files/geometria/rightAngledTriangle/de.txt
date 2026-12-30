@@ -1,0 +1,5 @@
+In einem rechtwinkligen Dreieck ist eine der Katheten $a cm und die andere $b cm lang. Wie viel cm beträgt seine Hypotenuse?
+In einem rechtwinkligen Dreieck ist eine der Katheten $a cm und die andere $b cm lang. Wie viel cm beträgt der Umfang?
+In einem rechtwinkligen Dreieck ist eine der Katheten $a cm und die andere $b cm lang. Wie viel cm² beträgt sein Flächeninhalt?
+Ein rechtwinkliges Dreieck hat eine Kathete mit der Länge $a cm und sein Flächeninhalt ist $a*$b/2 cm². Wie viel cm ist der andere Kathete?
+Ein rechtwinkliges Dreieck hat eine Kathete mit der Länge $a cm und sein Flächeninhalt ist $a*$b/2 cm². Wie viele cm beträgt sein Umfang?

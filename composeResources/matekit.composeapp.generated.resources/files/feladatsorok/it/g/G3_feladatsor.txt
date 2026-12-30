@@ -1,0 +1,8 @@
+Quanto vale la somma degli angoli interni di un quadrilatero? (Inserisci un numero!)
+Quanto vale la somma degli angoli interni di un pentagono? (Inserisci un numero!)
+Quanto vale la somma degli angoli esterni di un quadrilatero? (Inserisci un numero!)
+Quanto vale la somma degli angoli esterni di un pentagono? (Inserisci un numero!)
+Quanti cm è la corda più lunga di una circonferenza di raggio 4 cm? (Inserisci un numero!)
+Un triangolo può avere due angoli retti? (S: sì, N: no)
+I lati di un triangolo possono misurare 3 cm, 2 cm e 5 cm? (S: sì, N: no)
+Quanti cm è il perimetro di un triangolo equilatero di lato 8 cm? (Inserisci un numero!)

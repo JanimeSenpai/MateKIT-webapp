@@ -1,0 +1,4 @@
+Ile jest liczb dwucyfrowych?
+Ile jest parzystych liczb dwucyfrowych?
+Ile jest liczb dwucyfrowych podzielnych przez 5?
+Ile jest liczb 2-cyfrowych kończących się cyfrą 2?

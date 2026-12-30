@@ -1,0 +1,6 @@
+Un lado de un rectángulo mide $a cm, el otro $b cm. ¿De cuántos cm es el perímetro del rectángulo?
+Un lado de un rectángulo mide $a cm, el otro $b cm. ¿De cuántos cm² es el área del rectángulo?
+Un lado de un rectángulo mide $a cm, su área es de $a*$b cm². ¿Cuánto mide el otro lado del rectángulo?
+Un lado de un rectángulo mide $a cm, su área es de $a*$b cm². ¿De cuántos cm es el perímetro del rectángulo?
+Un lado de un rectángulo mide $a cm, su perímetro es de 2*($a+$b) cm. ¿Cuánto mide el otro lado del rectángulo?
+Un lado de un rectángulo mide $a cm, su perímetro es de 2*($a+$b) cm. ¿De cuántos cm² es el área del rectángulo?

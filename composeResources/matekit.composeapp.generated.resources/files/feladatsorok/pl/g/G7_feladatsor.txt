@@ -1,0 +1,6 @@
+Chcesz oprawić obrazek o wymiarach 10*15 w ramę z listwy o szerokości 2 cm tak, aby cały obrazek był widoczny. Jak długiej listwy potrzebujesz na wykonanie ramy? (Listwa o prostokątnym przekroju) (Podaj jedną liczbę!)
+Z 3 sześcianów o krawędzi 4 cm budujemy wieżę. Ile centymetrów kwadratowych wynosi pole powierzchni tej bryły? (Podaj jedną liczbę!)
+Otwarte od góry pudełko ma ścianki o grubości 1 cm. Jego wymiary zewnętrzne to: szerokość: 20 cm, długość: 10 cm, wysokość: 8 cm. Ile centymetrów sześciennych wynosi jego objętość wewnętrzna?
+0,2 decymetra sześciennego + 2 metry sześcienne=? centymetrów sześciennych
+0,4 decymetra kwadratowego + 1 metr kwadratowy=? centymetrów kwadratowych
+Objętość sześcianu wynosi 1 litr, ile cm ma jego krawędź? (grubość ścianek=0) (Podaj jedną liczbę!)

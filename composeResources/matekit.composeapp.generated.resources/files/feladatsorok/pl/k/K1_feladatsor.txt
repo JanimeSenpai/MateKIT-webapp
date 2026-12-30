@@ -1,0 +1,6 @@
+Na ile sposobów można wybrać jedno dziecko spośród 9?
+Na ile sposobów można ustawić w kolejce 3 dzieci?
+Na ile sposobów można utworzyć liczbę trzycyfrową z cyfr 1, 2, 3?
+Na ile sposobów można utworzyć liczbę trzycyfrową z cyfr 1, 2, 2?
+Na ile sposobów można utworzyć liczbę trzycyfrową z cyfr 1, 2, 0?
+Na ile sposobów można wybrać 2 dzieci spośród 4?

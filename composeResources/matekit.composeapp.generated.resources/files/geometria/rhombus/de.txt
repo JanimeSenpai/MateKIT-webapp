@@ -1,0 +1,3 @@
+Die Seite einer Raute ist $a cm, wie viel cm beträgt ihr Umfang?
+Eine Raute hat eine Seite von $a cm und eine Höhe von $b cm. Wie viel cm² beträgt ihr Flächeninhalt?
+Eine Diagonale einer Raute ist $a und die andere ist $b cm lang. Wie viel cm² beträgt seine Flächeninhalt?

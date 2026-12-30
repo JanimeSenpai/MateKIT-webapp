@@ -1,104 +1,80 @@
 <!DOCTYPE html>
-<html>
+<html lang="hu">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="MateKIT - Ingyenes Díjnyertes Matematikai Oktatóprogram">
-    <meta name="keywords" content="MateKIT, oktatás, matematika, matematika tanulás, matematikai oktatóprogram, központi felvételi, matematika felvételi">
-    <title>MateKIT online</title>
-    <script type="text/javascript" async
-            src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.6/MathJax.js?config=TeX-AMS_HTML"></script>
-     <script defer src="https://cloud.umami.is/script.js" data-website-id="6093dfab-f251-4ee7-8dfe-a562bb1abbd1"></script>
-
-    <script type="application/javascript" src="skiko.js"></script>
-
-    <style>
-        html, body {
-            width: 100%;
-            height: 100%;
-            margin: 0;
-            padding: 0;
-            background-color: white;
-            overflow: hidden;
-        }
-           #ComposeTarget {
-            position: relative;
-            z-index: 1; /* Lower than the math content */
-            width: 100%;
-            height: 100%;
-        }
-        #warning {
-            position: absolute;
-            top: 100px;
-            left: 100px;
-            max-width: 830px;
-            z-index: 100;
-            background-color: white;
-            font-size: initial;
-            display: none;
-        }
-        #warning li {
-            padding-bottom: 15px;
-        }
-
-        #warning span.code {
-            font-family: monospace;
-        }
-
-        ul {
-            margin-top: 0;
-            margin-bottom: 15px;
-        }
-
-        #footer {
-            position: fixed;
-            bottom: 0;
-            width: 100%;
-            z-index: 1000;
-            background-color: white;
-            font-size: initial;
-        }
-       #mathContent {
-            position: absolute;
-          width: 100%;
-
-            top: 0px; /* Adjust as needed */
-            z-index: 10; /* Higher than the canvas */
-            font-size: 2.25rem; /* 36px equivalent if base is 16px */
-            text-align: center; /* Center text within the div */
-            overflow-y: auto; /* Enable vertical scrolling */
-            max-height: 75vh; /* Limit height to viewport height */
-           /* background-color:#FEF7FF;*/
-        }
-        #simpleLog {
-    position: absolute;
-    width: 100%;
-    top: 0px; /* Adjust as needed */
-    z-index: 10; /* Higher than the canvas */
-    font-size: 2.25rem; /* 36px equivalent if base is 16px */
-  //  text-align: center; /* Center text within the div */
-    overflow-y: auto; /* Enable vertical scrolling */
-    max-height: 80vh; /* Limit height to viewport height */
-    font-family: "Courier New", Courier, monospace; /* Use a monospace font */
-    /* background-color:#FEF7FF; */
-    padding-left: 200px; /* Add padding to the left */
-    padding-right: 200px; /* Add padding to the right */
-}
-        #close {
-            position: absolute;
-            top: 0;
-            right: 10px;
-            cursor: pointer;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>MateKIT</title>
+  <meta name="description" content="MateKIT – Ingyenes, díjnyertes matematikai oktatóprogram">
+  <meta name="theme-color" content="#ff7b00">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="MateKIT">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <style>
+    html, body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: #0f131b;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    #loading {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      background: #0f131b;
+      color: #f1f4fa;
+      z-index: 10;
+    }
+    .spinner {
+      width: 44px;
+      height: 44px;
+      border: 4px solid rgba(255, 123, 0, 0.25);
+      border-top-color: #ff7b00;
+      border-radius: 50%;
+      animation: spin 0.85s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
 </head>
 <body>
-<div>
-    <div id="mathContent" style="text-align:center"></div>
-    <div id="simpleLog" ></div>
-    <canvas id="ComposeTarget"></canvas>
-    <script src="composeApp.js"></script>
-</div>
+  <div id="loading">
+    <img src="favicon.svg" alt="MateKIT" width="72" height="72">
+    <div class="spinner"></div>
+    <div>MateKIT betöltése...</div>
+  </div>
+  <script>
+    (function () {
+      window.__matekitOriginalLanguage = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
+      var langsDesc = Object.getOwnPropertyDescriptor(Navigator.prototype, "languages");
+      if (langsDesc && langsDesc.get) {
+        Object.defineProperty(Navigator.prototype, "languages", Object.assign({}, langsDesc, {
+          get: function () {
+            if (window.__customLocale) { return [window.__customLocale]; }
+            return langsDesc.get.apply(this);
+          }
+        }));
+      }
+      var langDesc = Object.getOwnPropertyDescriptor(Navigator.prototype, "language");
+      if (langDesc && langDesc.get) {
+        Object.defineProperty(Navigator.prototype, "language", Object.assign({}, langDesc, {
+          get: function () {
+            if (window.__customLocale) { return window.__customLocale; }
+            return langDesc.get.apply(this);
+          }
+        }));
+      }
+    })();
+  </script>
+  <script type="application/javascript" src="composeApp.js"></script>
 </body>
-
 </html>

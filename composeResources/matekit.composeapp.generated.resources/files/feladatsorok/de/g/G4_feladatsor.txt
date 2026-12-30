@@ -1,0 +1,8 @@
+Wie viele cm beträgt die Seitenlänge eines Quadrats mit einem Flächeninhalt von 81 Quadratzentimetern? (Geben Sie eine Zahl an!)
+Wie viele cm beträgt eine Seite eines regelmäßigen Sechsecks mit einem Umfang von 72 cm? (Geben Sie eine Zahl an!)
+Wie viele Grad hat ein Innenwinkel eines regelmäßigen Sechsecks? (Geben Sie eine Zahl an!)
+Wie viele Diagonalen hat ein regelmäßiges Sechseck?
+Wie viele Diagonalen hat ein regelmäßiges Siebeneck?
+Wie viele cm beträgt der Umfang eines Rechtecks mit den Seitenlängen 7 cm und 9 cm? (Geben Sie eine Zahl an!)
+Wie viele cm² beträgt der Flächeninhalt eines Rechtecks mit den Seitenlängen 7 cm und 9 cm? (Geben Sie eine Zahl an!)
+Wie viele Quadratzentimeter beträgt der Flächeninhalt eines rechtwinkligen Dreiecks mit den Katheten 8 cm und 10 cm? (Geben Sie eine Zahl an!)

@@ -1,0 +1,2 @@
+Las dos diagonales de un deltoide miden $a y $b cm. ¿De cuántos cm² es el área del deltoide?
+Los dos lados de un deltoide miden $a y $b cm. ¿De cuántos cm es el perímetro del deltoide?

@@ -1,0 +1,2 @@
+Krawędź sześcianu ma długość $a cm. Ile cm² wynosi jego pole powierzchni?
+Krawędź sześcianu ma długość $a cm. Ile cm³ wynosi jego objętość?

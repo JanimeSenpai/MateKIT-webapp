@@ -1,0 +1,2 @@
+Un cubo mide $a cm de cada lado. ¿De cuántos cm² es el área de su superficie?
+Un cubo mide $a cm de cada lado. ¿De cuántos cm³ es su volumen?

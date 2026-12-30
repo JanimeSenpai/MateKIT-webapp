@@ -1,0 +1,3 @@
+¿Cuántos números de 3 cifras tienen todas sus cifras diferentes?
+¿Cuántos números de 3 cifras contienen el dígito 8?
+¿De cuántas maneras se puede dividir a 6 personas en 2 grupos?

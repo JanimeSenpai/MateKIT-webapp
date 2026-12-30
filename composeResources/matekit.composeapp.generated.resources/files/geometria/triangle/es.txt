@@ -1,0 +1,4 @@
+Los lados de un triángulo miden $a, $b, y $c cm. ¿De cuántos cm es su perímetro?
+Uno de los lados de un triángulo mide $a cm, la altura correspondiente mide $b cm. ¿De cuántos cm² es el área del triángulo?
+Uno de los lados de un triángulo mide $a cm, su área es de $a*$b/2 cm². ¿Cuántos cm mide la altura perteneciente al mismo lado?
+Dos lados de un triángulo miden $a y $b cm, su perímetro es de $a+$b+$c cm. ¿Cuántos cm mide el tercer lado?

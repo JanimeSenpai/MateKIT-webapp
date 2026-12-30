@@ -1,0 +1,2 @@
+Uno de los lados de un triángulo equilátero mide $a cm. ¿De cuántos cm es su perímetro?
+El perímetro de un triángulo equilátero mide 3*$a cm. ¿Cuántos cm mide su lado?

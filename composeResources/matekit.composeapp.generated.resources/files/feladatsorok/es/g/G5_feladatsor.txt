@@ -1,0 +1,5 @@
+¿Cómo se llama un cuadrilátero que tiene al menos un par de lados paralelos?
+¿Cómo se llama el segmento que une el centro de un círculo con un punto de la circunferencia?
+¿Cómo se calcula el área de un rectángulo de lados a y b? A: 2(a+b) B: a*b C:(a+b)*(a+b) D: 2ab/2 (¡Indica una letra mayúscula!)
+¿Cuántos centímetros cúbicos mide el volumen de un cubo de 8 cm de arista? (¡Indica un número!)
+¿Cuántos centímetros cuadrados mide el área de la superficie de un cubo de 8 cm de arista? (¡Indica un número!)
